@@ -1,0 +1,228 @@
+- generic [ref=e2]:
+  - link "Lewati navigasi" [ref=e3] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=e4]:
+    - complementary "Navigasi aplikasi" [ref=e5]:
+      - generic [ref=e6]: USIDIntelligence
+      - navigation "Navigasi utama" [ref=e12]:
+        - link "Action Center" [ref=e13] [cursor=pointer]:
+          - /url: "#content"
+        - link "Prioritas" [ref=e19] [cursor=pointer]:
+          - /url: "#priority"
+        - link "Audit trail" [ref=e22] [cursor=pointer]:
+          - /url: "#audit"
+      - generic [ref=e27]:
+        - generic [ref=e28]: DATA SIMULASI
+        - button "Reset demo" [active] [ref=e30] [cursor=pointer]
+        - paragraph [ref=e36]: v0.1 • Frontend prototype
+    - generic [ref=e37]:
+      - banner [ref=e38]:
+        - generic [ref=e39]:
+          - paragraph [ref=e40]: COLLECTION INTELLIGENCE
+          - heading "USID Action Center" [level=1] [ref=e41]
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - text: Peran demo
+            - combobox "Peran demo" [ref=e44]:
+              - option "Supervisor" [selected]
+              - option "Account Officer"
+          - generic [ref=e45]:
+            - text: Cabang demo
+            - generic [ref=e50]: Jakarta Pusat
+      - main [ref=e51]:
+        - generic [ref=e342]: Demo direset ke kondisi awal.
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - paragraph [ref=e54]: "REFERENSI DEMO: 30 Nov 2026"
+            - heading "Prioritaskan verifikasi, lalu tindak lanjut." [level=2] [ref=e346]
+            - paragraph [ref=e56]: Signal adalah bahan peninjauan—bukan vonis maupun keputusan pembiayaan.
+          - generic [ref=e57]: Human in the loopSupervisor memverifikasi sebelum penugasan.
+        - region "Ringkasan kasus" [ref=e62]:
+          - article [ref=e63]:
+            - generic [ref=e69]:
+              - text: "7"
+              - paragraph [ref=e70]: Kasus aktif
+          - article [ref=e71]:
+            - generic [ref=e75]:
+              - text: "1"
+              - paragraph [ref=e76]: Prioritas tinggi
+          - article [ref=e77]:
+            - generic [ref=e82]:
+              - text: "0"
+              - paragraph [ref=e83]: Selesai
+          - article [ref=e84]:
+            - generic [ref=e91]:
+              - text: "7"
+              - paragraph [ref=e92]: Dalam tampilan
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - generic [ref=e96]:
+                - paragraph [ref=e97]: ANTRIAN KERJA
+                - heading "Prioritas tindakan" [level=2] [ref=e98]
+              - generic [ref=e99]: 7 kasus
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - generic [ref=e105]: Cari ID atau alias
+                - textbox "Cari ID atau alias" [ref=e106]:
+                  - /placeholder: Cari A-102 atau CASE...
+              - combobox "Filter cabang" [ref=e107]:
+                - option "Semua cabang" [selected]
+                - option "Jakarta Pusat"
+                - option "Bandung"
+                - option "Surabaya"
+              - combobox "Filter status" [ref=e108]:
+                - option "Semua status" [selected]
+                - option "Perlu tinjau"
+                - option "Ditugaskan"
+                - option "Dalam proses"
+                - option "Selesai"
+                - option "Ditolak"
+              - combobox "Filter prioritas" [ref=e109]:
+                - option "Semua prioritas" [selected]
+                - option "Tinggi"
+                - option "Sedang"
+            - region "Daftar kasus prioritas" [ref=e110]:
+              - table "Daftar kasus prioritas" [ref=e111]:
+                - caption [ref=e112]: Daftar kasus prioritas
+                - rowgroup [ref=e113]:
+                  - row [ref=e114]:
+                    - columnheader "Anggota" [ref=e115]
+                    - columnheader "Sinyal" [ref=e116]
+                    - columnheader "Prioritas" [ref=e117]
+                    - columnheader "Status" [ref=e118]
+                    - columnheader "Aksi" [ref=e119]
+                - rowgroup [ref=e121]:
+                  - row [ref=e347] [cursor=pointer]:
+                    - rowheader "A-101 CASE-001" [ref=e348]:
+                      - generic [ref=e349]: A-101
+                      - text: CASE-001
+                    - cell "Terlambat" [ref=e350]
+                    - cell "sedang" [ref=e351]
+                    - cell "Perlu tinjau" [ref=e353]
+                    - cell [ref=e355]:
+                      - button "Buka CASE-001" [ref=e356]
+                  - row [ref=e359] [cursor=pointer]:
+                    - rowheader "A-102 CASE-002" [ref=e135]:
+                      - generic [ref=e136]: A-102
+                      - text: CASE-002
+                    - cell "TerlambatSebagian" [ref=e137]
+                    - cell "tinggi" [ref=e138]
+                    - cell "Perlu tinjau" [ref=e360]
+                    - cell [ref=e142]:
+                      - button "Buka CASE-002" [ref=e143]
+                  - row [ref=e361] [cursor=pointer]:
+                    - rowheader "A-107 CASE-007" [ref=e362]:
+                      - generic [ref=e363]: A-107
+                      - text: CASE-007
+                    - cell "Terlambat" [ref=e364]
+                    - cell "sedang" [ref=e365]
+                    - cell "Perlu tinjau" [ref=e367]
+                    - cell [ref=e369]:
+                      - button "Buka CASE-007" [ref=e370]
+                  - row [ref=e373] [cursor=pointer]:
+                    - rowheader "A-109 CASE-009" [ref=e374]:
+                      - generic [ref=e375]: A-109
+                      - text: CASE-009
+                    - cell "Sebagian" [ref=e376]
+                    - cell "sedang" [ref=e377]
+                    - cell "Perlu tinjau" [ref=e379]
+                    - cell [ref=e381]:
+                      - button "Buka CASE-009" [ref=e382]
+                  - row [ref=e385] [cursor=pointer]:
+                    - rowheader "B-203 CASE-013" [ref=e386]:
+                      - generic [ref=e387]: B-203
+                      - text: CASE-013
+                    - cell "Terlambat" [ref=e388]
+                    - cell "sedang" [ref=e389]
+                    - cell "Perlu tinjau" [ref=e391]
+                    - cell [ref=e393]:
+                      - button "Buka CASE-013" [ref=e394]
+                  - row [ref=e397] [cursor=pointer]:
+                    - rowheader "B-207 CASE-017" [ref=e398]:
+                      - generic [ref=e399]: B-207
+                      - text: CASE-017
+                    - cell "Sebagian" [ref=e400]
+                    - cell "sedang" [ref=e401]
+                    - cell "Perlu tinjau" [ref=e403]
+                    - cell [ref=e405]:
+                      - button "Buka CASE-017" [ref=e406]
+                  - row [ref=e409] [cursor=pointer]:
+                    - rowheader "C-301 CASE-019" [ref=e410]:
+                      - generic [ref=e411]: C-301
+                      - text: CASE-019
+                    - cell "Terlambat" [ref=e412]
+                    - cell "sedang" [ref=e413]
+                    - cell "Perlu tinjau" [ref=e415]
+                    - cell [ref=e417]:
+                      - button "Buka CASE-019" [ref=e418]
+          - complementary "Detail kasus" [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e208]:
+                - paragraph [ref=e209]: DETAIL KASUS
+                - heading "A-102" [level=2] [ref=e210]
+                - paragraph [ref=e211]: CASE-002 • JKT-01
+              - generic [ref=e212]: tinggi
+            - generic [ref=e213]: Perlu tinjau
+            - generic [ref=e215]:
+              - heading "Mengapa muncul?" [level=3] [ref=e216]
+              - paragraph [ref=e219]: Aturan ilustratif mengevaluasi 3 angsuran terakhir yang telah jatuh tempo. Bukan model prediksi.
+              - generic [ref=e220]:
+                - text: 3 pembayaran melewati jatuh tempo
+                - list [ref=e221]:
+                  - listitem [ref=e222]: "2026-09-10: Rp 1.000.000 dari Rp 1.000.000 • dibayar 2026-09-18"
+                  - listitem [ref=e223]: "2026-10-10: Rp 550.000 dari Rp 1.000.000 • dibayar 2026-10-15"
+                  - listitem [ref=e224]: "2026-11-10: Rp 1.000.000 dari Rp 1.000.000 • dibayar 2026-11-18"
+              - generic [ref=e225]:
+                - text: 1 pembayaran belum penuh
+                - list [ref=e226]:
+                  - listitem [ref=e227]: "2026-10-10: Rp 550.000 dari Rp 1.000.000"
+            - generic [ref=e228]:
+              - heading "Riwayat angsuran" [level=3] [ref=e229]
+              - generic [ref=e234]:
+                - generic [ref=e235]:
+                  - generic [ref=e236]: Jatuh tempo10 Agu 2026
+                  - generic [ref=e237]:
+                    - text: Rp 1.000.000
+                    - generic [ref=e238]: dari Rp 1.000.000
+                  - generic [ref=e239]: 10 Agu 2026
+                - generic [ref=e240]:
+                  - generic [ref=e241]: Jatuh tempo10 Sep 2026
+                  - generic [ref=e242]:
+                    - text: Rp 1.000.000
+                    - generic [ref=e243]: dari Rp 1.000.000
+                  - generic [ref=e244]: 18 Sep 2026
+                - generic [ref=e245]:
+                  - generic [ref=e246]: Jatuh tempo10 Okt 2026
+                  - generic [ref=e247]:
+                    - text: Rp 550.000
+                    - generic [ref=e248]: dari Rp 1.000.000
+                  - generic [ref=e249]: 15 Okt 2026
+                - generic [ref=e250]:
+                  - generic [ref=e251]: Jatuh tempo10 Nov 2026
+                  - generic [ref=e252]:
+                    - text: Rp 1.000.000
+                    - generic [ref=e253]: dari Rp 1.000.000
+                  - generic [ref=e254]: 18 Nov 2026
+                - generic [ref=e255]:
+                  - generic [ref=e256]: Jatuh tempo10 Des 2026
+                  - generic [ref=e257]:
+                    - text: Rp 1.000.000
+                    - generic [ref=e258]: dari Rp 1.000.000
+                  - generic [ref=e259]: 10 Des 2026
+            - generic [ref=e421]:
+              - heading "Verifikasi supervisor" [level=3] [ref=e422]
+              - generic [ref=e427]:
+                - text: Pilih AO
+                - combobox "Pilih AO" [ref=e428]:
+                  - option "AO-RINA · Jakarta" [selected]
+                  - option "AO-BIMA · Bandung/Surabaya"
+              - button "Verifikasi & tugaskan" [ref=e429] [cursor=pointer]
+              - button "Tolak sinyal" [ref=e432] [cursor=pointer]
+            - generic [ref=e276]:
+              - heading "Audit trail" [level=3] [ref=e277]
+              - list [ref=e282]:
+                - listitem [ref=e283]:
+                  - generic [ref=e284]: Sinyal terdeteksi
+                  - generic [ref=e285]: Evaluasi rutin untuk A-102; menunggu verifikasi supervisor.
+                  - generic [ref=e286]: 2026-11-30 08:00 • Sistem
