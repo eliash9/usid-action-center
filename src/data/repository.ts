@@ -1,7 +1,7 @@
 import { createSeed } from './seed'
 import type { SeedData } from '../domain/types'
 
-const KEY = 'usid-action-center-v1'
+const KEY = 'SIBMT-action-center-v1'
 export interface CaseRepository { load(): SeedData; save(data: SeedData): void; reset(): SeedData }
 export const localRepository: CaseRepository = {
   load() { const saved = localStorage.getItem(KEY); return saved ? JSON.parse(saved) as SeedData : createSeed() },
